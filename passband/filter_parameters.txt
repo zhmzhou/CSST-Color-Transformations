@@ -1,0 +1,40 @@
+# C11 NEW
+#
+# T(lambda): dimensionless total system throughput.
+# F_lambda(lambda): intrinsic spectral flux density per unit wavelength.
+# lambda and pivot wavelength are in Angstrom.
+# All integrals are evaluated over the filter passband.
+#
+# effwave_Angstrom = pivot_wavelength
+# pivot_wavelength = sqrt(
+#     integral(lambda * T(lambda) d_lambda)
+#     / integral(T(lambda) / lambda d_lambda)
+# )
+#
+# extinction = k_band = A_band / A_V
+# A_band = -2.5 * log10(I_ext / I_0)
+# I_0 = integral(F_lambda(lambda) * T(lambda) * lambda d_lambda)
+# I_ext = integral(F_lambda(lambda) * T(lambda) * lambda
+#                  * 10**(-0.4 * A_lambda(lambda)) d_lambda)
+# A_lambda(lambda) = A_V * k_lambda(lambda)
+# A_band, A_lambda and A_V are in mag; extinction is dimensionless.
+# Band extinction depends on the source spectrum and extinction law.
+#
+filter           effwave_Angstrom  extinction
+app_CSST_nuv                 2925        1.88
+app_CSST_u                   3606        1.57
+app_CSST_v                   3970        1.47
+app_CSST_g                   4729        1.22
+app_CSST_r                   6186        0.88
+app_CSST_i                   7661        0.65
+app_CSST_z                   9022        0.48
+app_CSST_WV                  5030        1.14
+app_CSST_WI                  7618        0.66
+app_Gaia3_G                  6217        0.92
+app_Gaia3_BP                 5109        1.13
+app_Gaia3_RP                 7769        0.64
+app_PS1_g                    4849        1.18
+app_PS1_r                    6201        0.88
+app_PS1_i                    7535        0.67
+app_PS1_z                    8674        0.51
+app_PS1_y                    9626        0.43
