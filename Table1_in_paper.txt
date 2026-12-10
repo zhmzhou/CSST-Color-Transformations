@@ -1,0 +1,37 @@
+# Coefficients of Filter Transformations
+# Source: table_fit_par.tex
+# direction: input photometric system to target photometric system.
+# m_X_minus_m_RX: target-minus-reference magnitude difference.
+# C_S: reference color.
+# a0, a1, a2, a3: coefficients of the color transformation.
+# Transformation definition: source manuscript equation eq:color_transform.
+# sigma: residual standard deviation in mag.
+# Fitting and residual-evaluation ranges: source manuscript section sec:Method.
+# P1 denotes PS1; G, G_BP and G_RP denote Gaia bands.
+direction     m_X_minus_m_RX  C_S              a0       a1       a2       a3   sigma
+Gaia_to_CSST  NUV_CSST-G      G_BP-G_RP    1.3276  -0.2741   7.1055  -3.3605  0.1712
+Gaia_to_CSST  u_CSST-G        G_BP-G_RP    0.8576  -1.2037   6.0300  -2.6835  0.1315
+Gaia_to_CSST  v_CSST-G        G_BP-G_RP    0.0681   1.3372   1.7339  -0.8431  0.0906
+Gaia_to_CSST  g_CSST-G        G_BP-G_RP    0.0095   0.5090   0.3821  -0.0489  0.0107
+Gaia_to_CSST  r_CSST-G        G_BP-G_RP   -0.0614  -0.0739  -0.1219   0.1418  0.0100
+Gaia_to_CSST  i_CSST-G        G_BP-G_RP    0.0054  -0.6269   0.1707  -0.0430  0.0029
+Gaia_to_CSST  z_CSST-G        G_BP-G_RP    0.0791  -0.8441   0.1159  -0.0168  0.0079
+Gaia_to_CSST  WV_CSST-G_BP    G_BP-G_RP   -0.0272   0.0755   0.0078   0.0076  0.0021
+Gaia_to_CSST  WI_CSST-G_RP    G_BP-G_RP   -0.0064   0.0229   0.0111  -0.0037  0.0007
+CSST_to_Gaia  G-i_CSST        (g-r)_CSST  -0.0408   0.8534  -0.4679   0.1608  0.0085
+CSST_to_Gaia  G_BP-WV_CSST    (g-r)_CSST   0.0343  -0.1179   0.0468  -0.0303  0.0021
+CSST_to_Gaia  G_RP-WI_CSST    (g-r)_CSST   0.0081  -0.0332  -0.0008   0.0008  0.0012
+PS1_to_CSST   NUV_CSST-g_P1   (g-r)_P1     0.9226   1.7401   5.1614  -3.4657  0.1292
+PS1_to_CSST   u_CSST-g_P1     (g-r)_P1     0.6747  -0.8311   6.3283  -3.7534  0.1045
+PS1_to_CSST   v_CSST-g_P1     (g-r)_P1    -0.1257   2.3208  -0.1341  -0.3597  0.0687
+PS1_to_CSST   g_CSST-g_P1     (g-r)_P1    -0.0056   0.1987  -0.0914   0.0242  0.0017
+PS1_to_CSST   r_CSST-r_P1     (g-r)_P1    -0.0006   0.0166  -0.0072   0.0048  0.0003
+PS1_to_CSST   i_CSST-i_P1     (g-r)_P1     0.0092  -0.0470   0.0342  -0.0185  0.0012
+PS1_to_CSST   z_CSST-z_P1     (g-r)_P1     0.0161  -0.0310  -0.0821   0.0571  0.0019
+PS1_to_CSST   WV_CSST-g_P1    (g-r)_P1    -0.0128   0.0590  -0.3244   0.0621  0.0037
+PS1_to_CSST   WI_CSST-i_P1    (g-r)_P1     0.0082   0.0289  -0.0620   0.0372  0.0012
+CSST_to_PS1   g_P1-g_CSST     (g-r)_CSST   0.0027  -0.1575   0.0418  -0.0033  0.0015
+CSST_to_PS1   r_P1-r_CSST     (g-r)_CSST   0.0008  -0.0154   0.0071  -0.0044  0.0003
+CSST_to_PS1   i_P1-i_CSST     (g-r)_CSST  -0.0092   0.0410  -0.0261   0.0131  0.0013
+CSST_to_PS1   z_P1-z_CSST     (g-r)_CSST  -0.0140   0.0146   0.0859  -0.0500  0.0020
+CSST_to_PS1   y_P1-z_CSST     (g-r)_CSST   0.0231  -0.0119  -0.1854   0.1098  0.0031
