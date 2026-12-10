@@ -1,0 +1,125 @@
+{
+  "schema_version": 4,
+  "method": "polynomial",
+  "n_colors": 1,
+  "mode": "av_corrected",
+  "bands": ["nuv", "u", "v", "g", "r", "i", "z", "wv", "wi"],
+  "extinction_file": "filter_extinction.json",
+  "powers": [
+    [1],
+    [2],
+    [3]
+  ],
+  "ps1": {
+    "color_pairs": [
+      ["app_ps1_g", "app_ps1_r"]
+    ],
+    "color_mean": [0.0],
+    "color_scale": [1.0],
+    "color_min": null,
+    "color_max": null,
+    "coefficients": {
+      "nuv": {
+        "intercept": 0.922577,
+        "coef": [1.74006194, 5.16135992, -3.46565496],
+        "reference_band": "app_ps1_g"
+      },
+      "u": {
+        "intercept": 0.67471976,
+        "coef": [-0.83113267, 6.32832362, -3.75338215],
+        "reference_band": "app_ps1_g"
+      },
+      "v": {
+        "intercept": -0.12572878,
+        "coef": [2.32079078, -0.13408139, -0.35970648],
+        "reference_band": "app_ps1_g"
+      },
+      "g": {
+        "intercept": -0.00558309,
+        "coef": [0.19872065, -0.09144353, 0.02420508],
+        "reference_band": "app_ps1_g"
+      },
+      "r": {
+        "intercept": -0.00064596,
+        "coef": [0.016588, -0.00718852, 0.00484219],
+        "reference_band": "app_ps1_r"
+      },
+      "i": {
+        "intercept": 0.00922468,
+        "coef": [-0.04703447, 0.03416107, -0.01849022],
+        "reference_band": "app_ps1_i"
+      },
+      "z": {
+        "intercept": 0.01609336,
+        "coef": [-0.03103149, -0.08206532, 0.05708942],
+        "reference_band": "app_ps1_z"
+      },
+      "wv": {
+        "intercept": -0.01282118,
+        "coef": [0.0590167, -0.32442901, 0.06212838],
+        "reference_band": "app_ps1_g"
+      },
+      "wi": {
+        "intercept": 0.00821563,
+        "coef": [0.0288984, -0.06199504, 0.03718584],
+        "reference_band": "app_ps1_i"
+      }
+    }
+  },
+  "gaia3": {
+    "color_pairs": [
+      ["app_gaia3_bp", "app_gaia3_rp"]
+    ],
+    "color_mean": [0.0],
+    "color_scale": [1.0],
+    "color_min": null,
+    "color_max": null,
+    "coefficients": {
+      "nuv": {
+        "intercept": 1.327584,
+        "coef": [-0.27413032, 7.10547824, -3.36052993],
+        "reference_band": "app_gaia3_g"
+      },
+      "u": {
+        "intercept": 0.8575565,
+        "coef": [-1.20367097, 6.03004606, -2.68354373],
+        "reference_band": "app_gaia3_g"
+      },
+      "v": {
+        "intercept": 0.06805693,
+        "coef": [1.33724259, 1.73389995, -0.84310966],
+        "reference_band": "app_gaia3_g"
+      },
+      "g": {
+        "intercept": 0.00952315,
+        "coef": [0.50904997, 0.38213445, -0.04889678],
+        "reference_band": "app_gaia3_g"
+      },
+      "r": {
+        "intercept": -0.06141846,
+        "coef": [-0.07391642, -0.121858, 0.14184927],
+        "reference_band": "app_gaia3_g"
+      },
+      "i": {
+        "intercept": 0.00542639,
+        "coef": [-0.62688058, 0.17071613, -0.0429583],
+        "reference_band": "app_gaia3_g"
+      },
+      "z": {
+        "intercept": 0.07910224,
+        "coef": [-0.84409841, 0.11585274, -0.01684398],
+        "reference_band": "app_gaia3_g"
+      },
+      "wv": {
+        "intercept": -0.02724586,
+        "coef": [0.07547784, 0.00775338, 0.00760714],
+        "reference_band": "app_gaia3_bp"
+      },
+      "wi": {
+        "intercept": -0.00639466,
+        "coef": [0.02292926, 0.01111241, -0.00371412],
+        "reference_band": "app_gaia3_rp"
+      }
+    }
+  }
+}
