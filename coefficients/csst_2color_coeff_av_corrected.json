@@ -4,7 +4,7 @@
   "n_colors": 2,
   "mode": "av_corrected",
   "bands": ["nuv", "u", "v"],
-  "extinction_file": "../../../../../code_calib/git/flux_dev/csst_msc_mbi_flux/data/filter_extinction.json",
+  "extinction_file": "filter_extinction.json",
   "powers": [
     [1, 0],
     [0, 1],
