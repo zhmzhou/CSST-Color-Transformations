@@ -33,4 +33,3 @@ print(t[keep]["file_prefix", "app_CSST_nuv", "CSST_nuv_coverage", "CSST_nuv_flag
 ```
 
 The source spectra are distributed by [STScI CALSPEC](https://www.stsci.edu/hst/instrumentation/reference-data-for-calibration-and-tools/astronomical-catalogs/calspec); the FITS file here contains their derived photometry, not the spectra.
-
