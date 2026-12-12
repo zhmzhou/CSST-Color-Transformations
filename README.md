@@ -1,5 +1,7 @@
 # Stellar color transformations for CSST, Gaia and Pan-STARRS1
 
+The Chinese Space Station Survey Telescope (CSST) is a 2 m space observatory designed for wide-field imaging and slitless spectroscopy. Its planned wide survey will use the Main Survey Camera (MSC) to image about 17,500 square degrees of sky from the near-ultraviolet to the near-infrared (255–1,000 nm). In the [CSST20260422 configuration](passband/CSST20260422/README.md), the camera combines six broad bands with a narrow blue *v* band and two wider bands, WV and WI, which overlap the Gaia BP and RP passbands, respectively.
+
 Use these relations to predict **stellar** AB magnitudes in the nine CSST20260422 imaging bands (NUV, u, v, g, r, i, z, WV and WI) from Gaia DR3 or Pan-STARRS1 (PS1) photometry. The coefficients were fitted to synthetic photometry of Milky Way stars. The archive also includes selected inverse relations, the adopted passbands, synthetic photometry of CALSPEC standards, and summary statistics for three tests in the paper. The fits describe stars in the sampled color and stellar-parameter ranges; they are not galaxy transformations.
 
 ## Where to start
