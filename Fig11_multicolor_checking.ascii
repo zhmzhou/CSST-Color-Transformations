@@ -1,5 +1,5 @@
 # Source figure: s6_shortwave_model_boxes.pdf
-# Cubic models on the common independent test sample.
+# Cubic models on the fitting sample.
 # Residual = simulated CSST magnitude - predicted CSST magnitude.
 # sigma_mmag: residual standard deviation (ddof=0).
 # Reduction (%) = 100 * (1 - sigma / sigma_reference), by system and band.
