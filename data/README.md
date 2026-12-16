@@ -1,6 +1,6 @@
 # CALSPEC synthetic photometry
 
-[calspec_sysmag.fits](calspec_sysmag.fits) contains synthetic **AB** magnitudes from CALSPEC stellar spectral energy distributions (SEDs) in the nine CSST20260422 bands, the five PS1 bands, and Gaia G, BP and RP. The Gaia values are already on the AB scale. Read the binary table by HDU number (`hdu=1`): it contains **159 records and 81 columns**. This is the parent photometry catalog, not the final comparison sample. It supplies directly synthesized magnitudes, not predictions or per-star transformation residuals.
+[calspec_sysmag.fits](calspec_sysmag.fits) contains synthetic **AB** magnitudes from CALSPEC stellar spectral energy distributions (SEDs) in the nine CSST20260422 bands, the five PS1 bands, and Gaia G, BP and RP. The Gaia values are already on the AB scale. Read the binary table by HDU number (`hdu=1`): it contains **159 records and 80 columns**. This is the parent photometry catalog, not the final comparison sample. It supplies directly synthesized magnitudes, not predictions or per-star transformation residuals.
 
 ## Which columns to read
 
